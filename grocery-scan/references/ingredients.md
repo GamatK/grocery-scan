@@ -93,7 +93,7 @@ mono- and diglycerides can carry small amounts of trans fat.
 | Bleached flour | −8 instead of −5 | Chemically bleached |
 | Phosphates and phosphoric acid | −5 once | Common in soda and processed meat/cheese |
 | Mild gums: guar, xanthan, gellan, locust bean, acacia, soy lecithin, cellulose powder | −3 each, max −6 | Generally fine, sign of processing |
-| Sugar stacking: 3 or more different added sweeteners (sugar, brown sugar, syrups, honey, juice concentrate, dextrose all count; lactose, fruit, and zero-calorie sweeteners like sucralose, stevia or erythritol don't) | −5 | Splitting sugar across names hides how much there is |
+| Sugar stacking: 3 or more different added sweeteners (sugar, brown sugar, syrups, honey, juice concentrate, dextrose all count; lactose, fruit, and zero-calorie sweeteners like sucralose, stevia or erythritol don't. Juice concentrates count only when the label shows added sugar above 0g; in a juice or juice drink with 0g added sugar they are the juice itself, so several of them is not stacking) | −5 | Splitting sugar across names hides how much there is |
 | Sugar (any form) is the first ingredient | −5 | Mostly sugar |
 | Long list: more than 12 ingredients | −3 | Top-level ingredients only; skip water, salt, added vitamins and minerals |
 | Long list: more than 20 ingredients | −6 instead of −3 | |

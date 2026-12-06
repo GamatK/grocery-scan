@@ -203,6 +203,14 @@ Handy measure: **protein per 100 calories** = protein grams ÷ calories × 100.
 For every goal: any trans fat above 0g is a flag, and sodium above 600mg per
 serving deserves a mention.
 
+Sugary drinks: for goals 1, 2 and 4, a drink with 10g or more of total sugar per
+serving is one flag even when the label says 0g added, because juice sugar without
+the fiber acts much like added sugar. That makes a 100% juice or sparkling juice
+"⚠️ Fine in small amounts", which matches what you'd say about it out loud.
+
+The verdict and the "Why" line have to agree. If you find yourself writing "fine
+as a treat" under a 👍, the verdict is wrong; recount the flags.
+
 Verdict, one of: **👍 Fits your goal · ⚠️ Fine in small amounts · 👎 Works against your goal**
 
 Pick it by counting flags from that goal's "Flag it" column (plus trans fat and
