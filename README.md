@@ -12,6 +12,10 @@ It asks two questions the first time: your goal, and what "healthy" means to you
 it remembers them. When the photo doesn't show the ingredients, it looks the
 product up in Open Food Facts by barcode or name and says so on the card.
 
+You can look a product up by name, but for the most exact result take a photo of
+the ingredient list and nutrition facts: a name can match a different size,
+flavor or year than the package in your hand.
+
 ## Install
 
 Download `grocery-scan.skill` from this repo and open it in Claude, or copy the

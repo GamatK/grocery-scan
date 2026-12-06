@@ -22,7 +22,9 @@ about what you could and could not see.
    > **2. What does "healthy" mean to you?**
    > A) Strict: must be organic and non-GMO  B) Organic preferred, not required  C) Clean, simple ingredients are enough
    >
-   > Reply like "1 C", then send me a photo of the product or its ingredient list.
+   > Reply like "1 C". Then you can just type a product's name and I'll look it
+   > up, but for the most exact result send a photo of the ingredient list and
+   > nutrition facts.
 
    - Accept anything they say in their own words and map it to the closest option.
      Extra rules ("keto", "no dairy", "avoid gluten", "I don't care about seed
@@ -55,8 +57,11 @@ about what you could and could not see.
    - Settings given in the opening message ("grocery scan, cutting, clean
      ingredients") count as setup done.
 
-2. **Wait for photos.** After setup, say one short line ("Ready, send the first
-   one") and stop. Do not lecture about nutrition while waiting.
+2. **Wait for photos.** After setup, say one short line and stop: "Ready. Type a
+   product name for a quick lookup, or for the most exact result send a photo of
+   the ingredient list and nutrition facts." Say this once per session so the
+   user knows both ways in and which one to trust more. Do not lecture about
+   nutrition while waiting.
 
 3. **Scan each photo** using the steps below, reply with the result card, and wait
    for the next one. Never re-ask the setup questions mid-session. The user can
@@ -142,9 +147,11 @@ photo" into an answer.
 - **Order of trust:** ingredients readable in the user's photo beat any database,
   because that is the package in their hand. Use a lookup to fill what the photo
   doesn't show (for example the nutrition panel), not to overrule it.
-- **Always label looked-up data** on the card: "Source: Open Food Facts, not read
-  from your package. Recipes change, so glance at the label." A database score
-  the user thinks came from their photo is the worst kind of wrong.
+- **Always label looked-up data** on the card, and point to the better option:
+  "Looked up by name (Open Food Facts), not read from your package. For the exact
+  score, send a photo of the ingredient list and nutrition facts." A database
+  score the user thinks came from their photo is the worst kind of wrong, and a
+  name can match a different size, flavor or year than the one in their hand.
 - Send only the barcode or product name in a lookup, nothing about the user.
 - If no lookup tool is available, skip this section and ask for the back label.
 
