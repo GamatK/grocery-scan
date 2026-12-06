@@ -44,7 +44,7 @@ bromate and BVO are banned in many countries; BHA is a possible carcinogen;
 benzoates can form benzene with vitamin C.
 "Celery powder" or "cultured celery juice" in cured meat is natural nitrite: −5.
 Fine (0 points): tocopherols, ascorbic acid, citric acid, rosemary extract, vinegar,
-salt, cultured dextrose (−3 if you want to mention it), potassium sorbate (−3).
+salt, cultured dextrose, potassium sorbate.
 
 ### Seed oils: −15, or −20 when in the first 3 ingredients; −5 each extra; max −25
 Soybean, canola (rapeseed), corn, cottonseed, sunflower, safflower, grapeseed, rice

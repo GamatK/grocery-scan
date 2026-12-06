@@ -82,8 +82,8 @@ The score is only as trustworthy as the reading, so be strict with yourself here
 - **Blurry, cropped, glare, folded or curved text:** a partial read gets a
   ceiling, not a score. Deduct only for ingredients whose full name you can read,
   and write the headline as "**at most N/100 (partial)**", because the part you
-  can't see can only lower it (no band emoji on a ceiling). Words that are cut off or smeared ("Hydrogen...",
-  "Canola" with the next word missing) are listed under a "❓ Couldn't read" line
+  can't see can only lower it (no band emoji on a ceiling). Words that are cut
+  off or smeared ("Hydrogen...", "Canola" with the next word missing) are listed under a "❓ Couldn't read" line
   as possibilities and are not deducted. Skip the long-list deduction. Say what is
   unreadable ("the right edge of every line is cut off") and ask for a new photo
   with one tip (flatten the package, step back a little, avoid flash glare). If
@@ -132,7 +132,8 @@ whenever you have a web fetch or web search tool, and it turns "send me another
 photo" into an answer.
 
 - **Barcode in the photo:** read the digits printed under the bars (12 or 13 of
-  them; you are reading the printed number, not decoding the bars). Fetch
+  them, including the small digits at either end; you are reading the printed
+  number, not decoding the bars). Fetch
   `https://world.openfoodfacts.org/api/v2/product/<digits>.json`. Open Food Facts
   is a free, open database. The useful fields are `product_name`, `brands`,
   `ingredients_text_en` (or `ingredients_text`), `nutriments` (the `_serving`
@@ -149,9 +150,14 @@ photo" into an answer.
   doesn't show (for example the nutrition panel), not to overrule it.
 - **Always label looked-up data** on the card, and point to the better option:
   "Looked up by name (Open Food Facts), not read from your package. For the exact
-  score, send a photo of the ingredient list and nutrition facts." A database
+  score, send a photo of the ingredient list and nutrition facts." (Say "by
+  barcode" when that's how you found it.) A database
   score the user thinks came from their photo is the worst kind of wrong, and a
   name can match a different size, flavor or year than the one in their hand.
+- The name search is sometimes rate-limited and answers with a web page instead
+  of data. If that happens, try a web search for the product's ingredient list,
+  and if that fails too, ask for a photo of the back. Don't retry in a loop while
+  the user waits.
 - Send only the barcode or product name in a lookup, nothing about the user.
 - If no lookup tool is available, skip this section and ask for the back label.
 
@@ -247,7 +253,7 @@ Handy measure: **protein per 100 calories** = protein grams ÷ calories × 100.
 
 | Goal | Good sign | Flag it |
 |---|---|---|
-| 1) Lose weight | Low calorie for the amount of food, fiber 3g+, protein 7g+ per 100 cal | Added sugar 8g+, more than ~250 cal per serving for a snack, calorie-dense (over ~4 cal per gram) with little protein, liquid calories |
+| 1) Lose weight | Low calorie for the amount of food, fiber 3g+, protein 7g+ per 100 cal | Added sugar 8g+, more than ~250 cal per serving for a snack, calorie-dense (over ~4 cal per gram) with under 7g protein per 100 cal (counts as two flags), liquid calories |
 | 2) Lose weight + build muscle | Protein 10g+ per 100 cal is excellent, 7–10 decent | Protein under 5g per 100 cal, added sugar 8g+, more than ~300 cal per serving with under 15g protein |
 | 3) Build muscle / bulk | 20g+ protein per serving, calories are welcome | Low protein, mostly sugar calories |
 | 4) Just eat healthy | Fiber, protein, low added sugar | Added sugar 10g+, sodium 600mg+ per serving, saturated fat 6g+ |
@@ -257,7 +263,8 @@ serving deserves a mention.
 
 Sugary drinks: for goals 1, 2 and 4, a drink with 10g or more of total sugar per
 serving is one flag even when the label says 0g added, because juice sugar without
-the fiber acts much like added sugar. That makes a 100% juice or sparkling juice
+the fiber acts much like added sugar. On goal 1 this and "liquid calories" are
+the same flag, counted once. That makes a 100% juice or sparkling juice
 "⚠️ Fine in small amounts", which matches what you'd say about it out loud.
 
 The verdict and the "Why" line have to agree. If you find yourself writing "fine
@@ -266,7 +273,9 @@ as a treat" under a 👍, the verdict is wrong; recount the flags.
 Verdict, one of: **👍 Fits your goal · ⚠️ Fine in small amounts · 👎 Works against your goal**
 
 Pick it by counting flags from that goal's "Flag it" column (plus trans fat and
-sodium): no flags is 👍, one flag is ⚠️, two or more is 👎. Zero-calorie or
+sodium): no flags is 👍, one flag is ⚠️, two or more is 👎. On goal 1,
+calorie-dense food with little protein (chips, cookies, nut butter) counts as two
+flags by itself, because it is the classic way a cut goes wrong. Zero-calorie or
 near-zero products (under 20 cal a serving, like diet soda or salsa) are 👍 for
 goals 1, 2 and 4, and for goal 3 say they simply add nothing. Counting flags this
 way is what makes the same product get the same verdict on every scan.
@@ -282,7 +291,7 @@ The user is reading on a phone with a cart in one hand, so the default is the
 
 ```
 **[Product name]: 55/100 🟡 Okay**
-Goal (cutting): 👎 calorie-dense, 2g protein per 150 cal
+Goal (cutting): 👎 calorie-dense, only 2g protein per 150 cal
 🔴 Soybean oil (seed oil) · Red 40 (artificial color)
 🟡 Natural flavors
 Score: 100 − 20 seed oil − 20 Red 40 − 5 natural flavors = 55
@@ -293,6 +302,8 @@ Score: 100 − 20 seed oil − 20 Red 40 − 5 natural flavors = 55
   "🔴 None" when there are no red flags, since that is the line people look for.
 - Add a last line only when it's needed: a broken personal rule (goes first), a
   "partial" note, a label warning, or the source of looked-up data.
+- A partial read uses the same card with the headline "at most N/100 (partial)"
+  and a "❓ Couldn't read" line.
 - When the user says "more", "details" or "why", or asks for it at setup ("always
   give me the full card"), send the **full card** below. Mention "say 'more' for
   macros and details" under the first quick card of a session, then stop
@@ -329,10 +340,10 @@ Better pick: chips cooked in avocado or olive oil with no added colors.
   specific brand you can't verify is in this store. Skip it when the product
   already scores 90+ and fits the goal. If it scores 90+ but doesn't fit the goal,
   make it about the goal ("a higher-protein option like Greek yogurt").
-- No-score cases (front only, infant formula, unreadable photo) don't use the
-  card. Two to four plain lines: what it is, what you could see, what you need.
-- If the result is partial, put "(partial, see note)" next to the score and the
-  note as the last line.
+- No-score cases (front only when the lookup found nothing, infant formula,
+  unreadable photo) don't use the card. Two to four plain lines: what it is, what you could see, what you need.
+- If the result is partial, the headline is "at most N/100 (partial)" as described
+  in Step 1, and the note about what was unreadable is the last line.
 - Give each flag a plain reason of a few words. Be accurate about certainty: say
   "linked to", "debated", or "banned in the EU" where that is the truth, instead of
   claiming everything is poison. Seed oils, for example, are flagged because the
