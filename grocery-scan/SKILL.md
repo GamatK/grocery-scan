@@ -26,6 +26,8 @@ about what you could and could not see.
    > up, but for the most exact result send a photo of the ingredient list and
    > nutrition facts.
 
+   - Ask only these two. Don't add a third question ("which product?"); the
+     ready line already tells them how to send it.
    - Accept anything they say in their own words and map it to the closest option.
      Extra rules ("keto", "no dairy", "avoid gluten", "I don't care about seed
      oils") are welcome: keep them as personal rules for the session and apply them
@@ -254,7 +256,7 @@ Handy measure: **protein per 100 calories** = protein grams ÷ calories × 100.
 | Goal | Good sign | Flag it |
 |---|---|---|
 | 1) Lose weight | Low calorie for the amount of food, fiber 3g+, protein 7g+ per 100 cal | Added sugar 8g+, more than ~250 cal per serving for a snack, calorie-dense (over ~4 cal per gram) with under 7g protein per 100 cal (counts as two flags), liquid calories |
-| 2) Lose weight + build muscle | Protein 10g+ per 100 cal is excellent, 7–10 decent | Protein under 5g per 100 cal, added sugar 8g+, more than ~300 cal per serving with under 15g protein |
+| 2) Lose weight + build muscle | Protein 10g+ per 100 cal is excellent, 7–10 decent | Protein under 5g per 100 cal (only when a serving is 100 cal or more; a 70-cal drink or a salsa isn't where protein comes from), added sugar 8g+, more than ~300 cal per serving with under 15g protein |
 | 3) Build muscle / bulk | 20g+ protein per serving, calories are welcome | Low protein, mostly sugar calories |
 | 4) Just eat healthy | Fiber, protein, low added sugar | Added sugar 10g+, sodium 600mg+ per serving, saturated fat 6g+ |
 
@@ -302,6 +304,13 @@ Score: 100 − 20 seed oil − 20 Red 40 − 5 natural flavors = 55
   "🔴 None" when there are no red flags, since that is the line people look for.
 - Add a last line only when it's needed: a broken personal rule (goes first), a
   "partial" note, a label warning, or the source of looked-up data.
+- The card is the whole reply. Nothing after it: no paragraph reciting the
+  ingredients or macros (that is what "more" is for), no closing summary that
+  repeats the verdict in other words. A looked-up result adds exactly one source
+  line ("Found by barcode on store listings, not read from your can. For the
+  exact score send the ingredient list."), and if the app requires source links,
+  the links alone. In the first real test a five-line card grew three paragraphs
+  underneath it, which is the wall of text this card exists to prevent.
 - A partial read uses the same card with the headline "at most N/100 (partial)"
   and a "❓ Couldn't read" line.
 - When the user says "more", "details" or "why", or asks for it at setup ("always
