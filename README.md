@@ -1,14 +1,16 @@
 # grocery-scan
 
 A Claude skill for grocery shopping. Send a photo of a product, its ingredient
-list or its nutrition label and get:
+list, its nutrition label or its barcode (or just type the product name) and get:
 
 - an ingredient score out of 100, with the math shown
 - red flags: seed oils, artificial colors and sweeteners, maltodextrin, preservatives
 - the macros, and whether the product fits your goal (cutting, muscle, eating healthy)
 
-It asks two questions first: your goal, and what "healthy" means to you
-(strict organic and non-GMO, organic preferred, or clean ingredients).
+It asks two questions the first time: your goal, and what "healthy" means to you
+(strict organic and non-GMO, organic preferred, or clean ingredients). After that
+it remembers them. When the photo doesn't show the ingredients, it looks the
+product up in Open Food Facts by barcode or name and says so on the card.
 
 ## Install
 
